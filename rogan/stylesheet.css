@@ -1,0 +1,144 @@
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-Bold.woff2') format('woff2'),
+        url('Downloads/Rogan-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-ExtraLight.woff2') format('woff2'),
+        url('Downloads/Rogan-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-ExtraBoldItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-ExtraBoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-BoldItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-ExtraLightItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-ExtraBold.woff2') format('woff2'),
+        url('Downloads/Rogan-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-MediumItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-Medium.woff2') format('woff2'),
+        url('Downloads/Rogan-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-Light.woff2') format('woff2'),
+        url('Downloads/Rogan-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-LightItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-Regular.woff2') format('woff2'),
+        url('Downloads/Rogan-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-RegularItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-RegularItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-SemiBold.woff2') format('woff2'),
+        url('Downloads/Rogan-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-SemiBoldItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-SemiBoldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-ThinItalic.woff2') format('woff2'),
+        url('Downloads/Rogan-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rogan';
+    src: url('Downloads/Rogan-Thin.woff2') format('woff2'),
+        url('Downloads/Rogan-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
